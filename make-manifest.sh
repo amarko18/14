@@ -18,9 +18,13 @@ cd "$(dirname "$0")"
 OUT=cache.appcache
 FILES="index.html jb.html style.css launch.js meme.png
        jb.js core.js mem.js int64.js ps4_offsets.js afterglow.js
+       600.bin 620.bin 650.bin 670.bin
+       700.bin 750.bin 800.bin 850.bin
+       900.bin 903.bin 950.bin 1000.bin
+       1050.bin 1100.bin 1150.bin
        patchset-1200.bin patchset-1202.bin patchset-1250.bin patchset-1252.bin
        patchset-1300.bin patchset-1302.bin patchset-1304.bin patchset-1350.bin
-       patchset-1352.bin patchset-1400.bin patchset-1402.bin 1100.bin 1150.bin
+       patchset-1352.bin patchset-1400.bin patchset-1402.bin
        hen.bin goldhen.bin"
 
 {
