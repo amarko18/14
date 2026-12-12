@@ -458,7 +458,7 @@ export const PS4 = {
 
 
 
-      "900": {
+      "9.00": {
   fw_status:
     "state=9.00 " +
     "webkit=9.00-identical " +

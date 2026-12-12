@@ -405,7 +405,7 @@ let mainMf = null,
        come up in WebKit and then write foreign addresses into the kernel --
        so it is refused here, before anything is touched. */
     const SUPPORTED = ["14.02", "14.00", "13.52", "13.50", "13.04", "13.02",
-                   "13.00", "12.52", "12.50", "12.02", "12.00" "900"];
+                   "13.00", "12.52", "12.50", "12.02", "12.00" "9.00"];
     if (params.get("afterglow") && SUPPORTED.indexOf(fwKey) < 0) {
       mark("FW-UNSUPPORTED", fwKey + " -- this build has a kernel stage for "
            + SUPPORTED.join(", ") + " only");
