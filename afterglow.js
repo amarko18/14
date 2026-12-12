@@ -138,6 +138,16 @@ const FIRMWARE = {
     padding:   0x0b39098,
     ghKmem:    0x0465a20,
   },
+  
+    "9.00": {
+    anchor:    0x00e6c60,   /* the lock the leak hands us */
+    swap_rbp:  0x0a80f68,   /* xchg rbp,rax ; ret */
+    prison0:   0x111fa18,   /* holds a pointer to prison0, so read it */
+    rootvnode: 0x2136e90,
+    padding:   0x0b39d98,   /* start of the zero run behind kernel text */
+    ghKmem:    0x0466540,
+  },
+  
 };
 
 let K = null;
