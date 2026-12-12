@@ -464,7 +464,6 @@ export const PS4 = {
     "webkit=9.00-identical " +
     "kernel=afterglow (apm-UAF, own kernel stage) " +
     "payload=hen.bin|goldhen.bin",
-
     k_idt_rsvd: 0x2d2430,
 
     wk_expm1_builtin: 0x2193f30,
