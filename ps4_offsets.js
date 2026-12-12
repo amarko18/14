@@ -1,62 +1,4 @@
 export const PS4 = {
-  "11.00": {
-    fw_status: "state=proven step4q=90/0 reboot=0 kernel_rvas=5/5-vs-dump",
-
-    k_idt_rsvd: 0x2d2430,
-
-    wk_expm1_builtin: 0x2193f30,
-
-    wk_JSFunction_m_function: 0x28,
-
-    wk_CSSFontFace_vtable: 0x3627aa8,
-
-    wk___imp___error: 0x36e1c68,
-    k__error: 0x3370,
-    wk___imp_strerror: 0x36e1c98,
-    c_strerror: 0x10d00,
-
-    wk_POP_RDI_RET: 0x357a0,
-    wk_POP_RAX_RET: 0x4e6a9,
-
-    wk_MOV_RDI_RSI_30_CALL: 0x24dae58,
-
-    wk_POP_RAX_MOV_RAX_JMP_18: 0x11d5d53,
-
-    wk_PUSH_RBP_MOV_RBP_RSP_10: 0x2f1890,
-
-    wk_MOV_RDI_RAX_8_CALL_20: 0x41a81,
-
-    wk_MOV_RDX_RAX_18_CALL_10: 0x90ffe6,
-
-    wk_PUSH_RDX_POP_RSP_RET: 0x1cc607a,
-
-    wk_MOV_QWORD_PTR_RDI_RAX_RET: 0x97db,
-    wk_LEAVE_RET: 0x31f9d,
-
-    wk_POP_RSI_RET: 0x249e2,
-    wk_POP_RDX_RET: 0x10d11,
-    wk_POP_RCX_RET: 0x71617,
-
-    wk_POP_R8_RET: 0xe53a2,
-    wk_POP_R9_RET: 0x6403a1,
-
-    pivot_view_sp: 0x18,
-
-    wk_ArrayBuffer_m_impl: 0x10,
-
-    wk_ArrayBuffer_m_contents_m_data: 0x10,
-
-    k_getpid: 0x1b280,
-
-    k_scan_stage1: 0x40000,
-    k_scan_stage2: 0x60000,
-
-    k_evf_cv: 0x7fc26f,
-    k_sysent_661: 0x1109350,
-    k_jmp_rsi: 0x71a21,
-  },
-
-
     "600": {
     fw_status: "state=proven step4q=90/0 reboot=0 kernel_rvas=5/5-vs-dump",
 
@@ -517,7 +459,11 @@ export const PS4 = {
 
 
       "900": {
-    fw_status: "state=proven step4q=90/0 reboot=0 kernel_rvas=5/5-vs-dump",
+  fw_status:
+    "state=9.00 " +
+    "webkit=9.00-identical " +
+    "kernel=afterglow (apm-UAF, own kernel stage) " +
+    "payload=hen.bin|goldhen.bin",
 
     k_idt_rsvd: 0x2d2430,
 
@@ -808,6 +754,62 @@ export const PS4 = {
   },
 
 
+   "11.00": {
+    fw_status: "state=proven step4q=90/0 reboot=0 kernel_rvas=5/5-vs-dump",
+
+    k_idt_rsvd: 0x2d2430,
+
+    wk_expm1_builtin: 0x2193f30,
+
+    wk_JSFunction_m_function: 0x28,
+
+    wk_CSSFontFace_vtable: 0x3627aa8,
+
+    wk___imp___error: 0x36e1c68,
+    k__error: 0x3370,
+    wk___imp_strerror: 0x36e1c98,
+    c_strerror: 0x10d00,
+
+    wk_POP_RDI_RET: 0x357a0,
+    wk_POP_RAX_RET: 0x4e6a9,
+
+    wk_MOV_RDI_RSI_30_CALL: 0x24dae58,
+
+    wk_POP_RAX_MOV_RAX_JMP_18: 0x11d5d53,
+
+    wk_PUSH_RBP_MOV_RBP_RSP_10: 0x2f1890,
+
+    wk_MOV_RDI_RAX_8_CALL_20: 0x41a81,
+
+    wk_MOV_RDX_RAX_18_CALL_10: 0x90ffe6,
+
+    wk_PUSH_RDX_POP_RSP_RET: 0x1cc607a,
+
+    wk_MOV_QWORD_PTR_RDI_RAX_RET: 0x97db,
+    wk_LEAVE_RET: 0x31f9d,
+
+    wk_POP_RSI_RET: 0x249e2,
+    wk_POP_RDX_RET: 0x10d11,
+    wk_POP_RCX_RET: 0x71617,
+
+    wk_POP_R8_RET: 0xe53a2,
+    wk_POP_R9_RET: 0x6403a1,
+
+    pivot_view_sp: 0x18,
+
+    wk_ArrayBuffer_m_impl: 0x10,
+
+    wk_ArrayBuffer_m_contents_m_data: 0x10,
+
+    k_getpid: 0x1b280,
+
+    k_scan_stage1: 0x40000,
+    k_scan_stage2: 0x60000,
+
+    k_evf_cv: 0x7fc26f,
+    k_sysent_661: 0x1109350,
+    k_jmp_rsi: 0x71a21,
+  },
 
   
 
