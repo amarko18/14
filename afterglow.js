@@ -48,15 +48,6 @@ const S = {
    written once. The 13.52 column was derived from the two kernel images
    offline and cross-checked against a second method per value. */
 const FIRMWARE = {
-  "9.00": {
-    anchor:    0x00e6c60,   /* same function, same place */
-    swap_rbp:  0x0a80c98,   /* 4e 95 c3, the only match in text */
-    prison0:   0x111fa18,   /* same, decoded from the same instruction */
-    rootvnode: 0x2136e90,
-    padding:   0x0b39ad8,
-    ghKmem:    0x0466290,
-  },
-
   "14.00": {
     anchor:    0x00e6c60,   /* the lock the leak hands us */
     swap_rbp:  0x0a80f68,   /* xchg rbp,rax ; ret */
